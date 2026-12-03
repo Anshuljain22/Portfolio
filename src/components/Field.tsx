@@ -323,17 +323,19 @@ export function Colophon({ lens }: { lens: LensId }) {
 
           <div className="mt-8 grid max-w-[32rem] grid-cols-1 gap-y-3 sm:grid-cols-2">
             {[
-              ["Email", "hello@arjunmehra.dev"],
-              ["Code", "github.com/arjunmehra"],
-              ["Films", "letterboxd.com/arjunm"],
-              ["Words", "arjunmehra.dev/notes"],
-            ].map(([k, val]) => (
+              ["Email", "jainanshul222004@gmail.com", "mailto:jainanshul222004@gmail.com"],
+              ["Code", "github.com/Anshuljain22", "https://github.com/Anshuljain22"],
+              ["LinkedIn", "linkedin.com/in/anshul-jain", "https://www.linkedin.com/in/anshul-jain-7b780a270/"],
+              ["Phone", "+91-8770118797", "tel:+918770118797"],
+            ].map(([k, val, href]) => (
               <a
                 key={k}
-                href="#s06"
+                href={href}
+                target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noreferrer" : undefined}
                 className="group flex items-baseline gap-3 border-b border-ink/15 py-1.5 transition-colors hover:border-oxide"
               >
-                <span className="label w-14 shrink-0 text-taupe">{k}</span>
+                <span className="label w-16 shrink-0 text-taupe">{k}</span>
                 <span className="text-[0.98rem] text-archive decoration-archive/40 underline-offset-4 group-hover:underline">
                   {val}
                 </span>
