@@ -114,7 +114,7 @@ export default function App() {
   const copyCollection = useCallback(() => {
     const text = saves.map((save, i) => `${i + 1}. ${save.title} (${save.kind})`).join("\n");
     if (navigator.clipboard) {
-      navigator.clipboard.writeText(`My field notes from Aarav's profile:\n${text}`).catch(() => undefined);
+      navigator.clipboard.writeText(`My field notes from Anshul's profile:\n${text}`).catch(() => undefined);
     }
   }, [saves]);
 

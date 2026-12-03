@@ -70,12 +70,12 @@ export function Header({
       />
       <div className="border-b border-[var(--line)] bg-[color-mix(in_srgb,var(--paper)_82%,transparent)] backdrop-blur-xl">
         <div className="mx-auto flex h-[68px] max-w-[1240px] items-center justify-between gap-4 px-5 lg:px-8">
-          <a href="#top" className="group flex items-center gap-2.5" aria-label="Aarav Mehta — back to top">
+          <a href="#top" className="group flex items-center gap-2.5" aria-label="Anshul Jain — back to top">
             <span className="serif flex h-[38px] w-[38px] items-center justify-center rounded-[11px] bg-[var(--ink)] pb-1 text-[22px] italic leading-none text-[var(--paper)] transition-transform duration-300 group-hover:-rotate-6">
               a<span className="text-[var(--accent)]">.</span>
             </span>
             <span className="flex flex-col leading-none">
-              <span className="serif text-[18px] tracking-[-0.01em] text-[var(--ink)]">aarav mehta</span>
+              <span className="serif text-[18px] tracking-[-0.01em] text-[var(--ink)]">anshul jain</span>
               <span className="mono mt-1 text-[8px] uppercase tracking-[0.16em] text-[var(--muted)]">
                 not just a résumé
               </span>

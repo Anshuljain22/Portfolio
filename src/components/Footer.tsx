@@ -25,7 +25,7 @@ export function Footer({ onOpenSearch, onSurprise }: { onOpenSearch: () => void;
                 a<span className="text-[var(--accent)]">.</span>
               </span>
               <div>
-                <p className="serif text-[18px] leading-none text-[var(--ink)]">aarav mehta</p>
+                <p className="serif text-[18px] leading-none text-[var(--ink)]">anshul jain</p>
                 <p className="mono mt-1 text-[8px] uppercase tracking-[0.15em] text-[var(--muted)]">
                   not just a résumé
                 </p>
