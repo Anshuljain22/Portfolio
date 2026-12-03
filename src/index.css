@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-paper: #efe8dc;
+  --color-sheet: #e4daca;
+  --color-ink: #171310;
+  --color-ink2: #2c241d;
+  --color-taupe: #6f6456;
+  --color-taupe-2: #b6a996;
+  --color-oxide: #b23a26;
+  --color-oxide-deep: #8a2a1a;
+  --color-archive: #27476b;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  background-color: #efe8dc;
+  color: #171310;
+  font-family: var(--font-sans);
+  font-synthesis-weight: none;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Paper grain — sits above the background, below content */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.32;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: #b23a26;
+  color: #efe8dc;
+}
+
+:focus-visible {
+  outline: 2px solid #b23a26;
+  outline-offset: 3px;
+}
+
+/* ---- catalogue primitives ---- */
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.figure {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+}
+
+.hand {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-optical-sizing: auto;
+  letter-spacing: -0.005em;
+}
+
+.stamp {
+  border: 1.5px solid #b23a26;
+  color: #b23a26;
+  transform: rotate(-4deg);
+  mix-blend-mode: multiply;
+  opacity: 0.86;
+}
+
+.rule-h {
+  border-top: 1px solid rgba(23, 19, 16, 0.22);
+}
+
+.rule-heavy {
+  border-top: 2px solid #171310;
+}
+
+.plate {
+  filter: saturate(0.72) contrast(1.04);
+}
+
+/* ticker */
+@keyframes drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.drift {
+  animation: drift 46s linear infinite;
+}
+
+/* entry */
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(14px) rotate(-0.5deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+}
+.settle {
+  animation: settle 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.scroll-x {
+  scrollbar-width: thin;
+  scrollbar-color: #b6a996 transparent;
+}
+.scroll-x::-webkit-scrollbar {
+  height: 6px;
+}
+.scroll-x::-webkit-scrollbar-thumb {
+  background: #b6a996;
+}
