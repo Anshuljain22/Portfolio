@@ -1,19 +1,18 @@
 // ─────────────────────────────────────────────────────────────
-//  ALL PLACEHOLDER CONTENT LIVES HERE — swap in your own later.
+//  Anshul Jain — Personalized Portfolio Data (Main Branch)
 // ─────────────────────────────────────────────────────────────
 
 export const ME = {
-  name: "Alex Doe",
-  first: "Alex",
-  location: "Somewhere on Earth",
+  name: "Anshul Jain",
+  first: "Anshul",
+  location: "Raipur, CG, India",
   timezone: "Asia/Kolkata",
-  email: "hello@example.com",
+  email: "jainanshul222004@gmail.com",
   links: [
-    { label: "GitHub", href: "#" },
-    { label: "LinkedIn", href: "#" },
-    { label: "Letterboxd", href: "#" },
-    { label: "MyAnimeList", href: "#" },
-    { label: "Steam", href: "#" },
+    { label: "GitHub", href: "https://github.com/Anshuljain22" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/anshul-jain-7b780a270/" },
+    { label: "Email", href: "mailto:jainanshul222004@gmail.com" },
+    { label: "Phone", href: "tel:+918770118797" },
   ],
 };
 
@@ -30,47 +29,46 @@ export const RADAR: RadarSet[] = [
   {
     id: "skills",
     label: "Skills",
-    caption: "What I can do when the deadline is real.",
-    axes: ["Frontend", "Backend", "Design Eye", "Problem Solving", "Communication", "Learning Speed"],
-    values: [88, 70, 66, 82, 76, 92],
+    caption: "What I bring when the pipeline or model is on the line.",
+    axes: ["GenAI & LLMs", "Data Eng", "Deep Learning", "Python & SQL", "MLOps / APIs", "Research"],
+    values: [94, 88, 90, 95, 82, 86],
   },
   {
     id: "vibes",
     label: "Vibes",
     caption: "What it's like to be around me.",
-    axes: ["Curiosity", "Humor", "Calm", "Chaos", "Empathy", "Ambition"],
-    values: [95, 82, 68, 54, 78, 72],
+    axes: ["Curiosity", "Adrenaline", "Gym Discipline", "Humor", "Loyalty", "Ambition"],
+    values: [95, 88, 86, 82, 92, 90],
   },
   {
     id: "taste",
     label: "Taste",
     caption: "Where my free time actually goes.",
-    axes: ["Anime", "Movies", "Games", "Music", "Travel", "Books"],
-    values: [92, 80, 76, 70, 66, 48],
+    axes: ["Anime", "Movies", "Series", "Games", "Music", "Travel"],
+    values: [94, 88, 86, 88, 92, 85],
   },
 ];
 
 export const STATS = [
-  { label: "Projects shipped", value: 24, suffix: "" },
-  { label: "Anime finished", value: 214, suffix: "" },
-  { label: "Places visited", value: 18, suffix: "" },
-  { label: "Games completed", value: 61, suffix: "" },
-  { label: "Cups of chai / coffee", value: 3000, suffix: "+" },
-  { label: "Hours of sleep (negotiable)", value: 6, suffix: "h" },
+  { label: "CGPA @ VIT", value: 8.61, suffix: "" },
+  { label: "IEEE Publication", value: 1, suffix: "" },
+  { label: "LangGraph Tools", value: 14, suffix: "" },
+  { label: "Climate Data (yrs)", value: 41, suffix: "" },
+  { label: "Hobbies (non-negotiable)", value: 6, suffix: "" },
+  { label: "Adrenaline level", value: 100, suffix: "%" },
 ];
 
 export const ON_REPEAT = [
-  "🎧 Lo-fi beats to refactor to",
-  "🎵 Ghibli piano covers",
-  "🎶 90s Bollywood on road trips",
-  "🎸 Indie rock for long walks",
-  "🎹 Game OSTs for deep focus",
-  "🎤 Anime openings, full volume",
-  "🎷 Jazz when it rains",
+  "🌙 The Weeknd — late-night coding & highway drives",
+  "🎛️ Fred again.. — high-energy focus & gym sets",
+  "🎤 KR$NA — sharp bars for debugging",
+  "🎧 Chaar Diwari — experimental & raw",
+  "🥀 Lana Del Rey — rain & late evenings",
+  "🎹 Kanye West — production that hits",
 ];
 
 /* ── Builder ─────────────────────────────────────────────── */
-export type StackCat = "Frontend" | "Backend" | "Tools" | "Learning";
+export type StackCat = "AI / ML" | "Data Eng" | "Backend" | "Tools";
 export interface StackItem {
   name: string;
   cat: StackCat;
@@ -79,20 +77,20 @@ export interface StackItem {
 }
 
 export const STACK: StackItem[] = [
-  { name: "React", cat: "Frontend", level: 3, note: "My home base. Hooks changed my life." },
-  { name: "TypeScript", cat: "Frontend", level: 3, note: "Because future-me deserves guardrails." },
-  { name: "Tailwind", cat: "Frontend", level: 3, note: "Design at the speed of thought." },
-  { name: "Next.js", cat: "Frontend", level: 2, note: "When a site needs to be fast and found." },
-  { name: "Framer Motion", cat: "Frontend", level: 2, note: "Motion is half of how software feels." },
-  { name: "Node.js", cat: "Backend", level: 2, note: "APIs, scripts, glue." },
-  { name: "PostgreSQL", cat: "Backend", level: 2, note: "Boring tech, great results." },
-  { name: "Python", cat: "Backend", level: 2, note: "For automation and quick experiments." },
-  { name: "Git", cat: "Tools", level: 3, note: "Commit early, apologise rarely." },
-  { name: "Figma", cat: "Tools", level: 2, note: "Pixels before code." },
-  { name: "Docker", cat: "Tools", level: 2, note: "Works on my machine → works on every machine." },
-  { name: "Rust", cat: "Learning", level: 1, note: "Fighting the borrow checker, slowly winning." },
-  { name: "Three.js", cat: "Learning", level: 1, note: "3D on the web is pure magic." },
-  { name: "ML basics", cat: "Learning", level: 1, note: "Curious, cautious, learning in public." },
+  { name: "Python", cat: "AI / ML", level: 3, note: "My primary weapon for ML, data pipelines, and agents." },
+  { name: "LangChain & LangGraph", cat: "AI / ML", level: 3, note: "Built a 14-tool Gemini agent and domain RAG systems." },
+  { name: "TensorFlow & PyTorch", cat: "AI / ML", level: 3, note: "Stacked LSTMs (R² = 0.9655) to deep learning pipelines." },
+  { name: "Hugging Face & Gemini", cat: "AI / ML", level: 3, note: "Fine-tuned Gemma 2-9b and orchestrated Gemini workflows." },
+  { name: "ChromaDB & RAG", cat: "AI / ML", level: 3, note: "Vector retrieval with all-MiniLM-L6-v2 embeddings." },
+  { name: "Apache Kafka", cat: "Data Eng", level: 3, note: "Streaming real-time playback events without dropping a beat." },
+  { name: "PySpark & Spark Streaming", cat: "Data Eng", level: 3, note: "Incremental batch + streaming lakehouse transformations." },
+  { name: "Apache Iceberg", cat: "Data Eng", level: 2, note: "ACID analytics tables for listening trends and CDC." },
+  { name: "PostgreSQL & SQL", cat: "Data Eng", level: 3, note: "Clean schemas, Debezium CDC, and fast analytical queries." },
+  { name: "FastAPI & Flask", cat: "Backend", level: 2, note: "Serving ML models and agent APIs cleanly." },
+  { name: "Java, C++, R", cat: "Backend", level: 2, note: "Core CS foundations, algorithms, and statistical computing." },
+  { name: "Docker & Git", cat: "Tools", level: 3, note: "Reproducible environments from laptop to production." },
+  { name: "Power BI", cat: "Tools", level: 2, note: "Interactive analytics dashboards for CredAIS survey data." },
+  { name: "xarray & Pandas", cat: "Tools", level: 3, note: "41 years of NCMRWF climate reanalysis data, sliced cleanly." },
 ];
 
 export interface Project {
@@ -107,33 +105,44 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    name: "Project Aurora",
-    emoji: "🌌",
-    tagline: "A weather app that tells you what to wear, not what the pressure is.",
-    tags: ["React", "API design", "UX"],
+    name: "Spotify Data Lakehouse & Agentic Analytics",
+    emoji: "🎵",
+    tagline: "End-to-end streaming lakehouse + a 14-tool Gemini LangGraph agent for natural-language music insights.",
+    tags: ["Kafka", "PySpark", "Apache Iceberg", "LangGraph", "Gemini"],
     story:
-      "I got tired of checking five numbers to answer one question. So I built something that answers the question directly.",
-    broke: "Time zones. Always time zones. A forecast that was 'tomorrow' for me was 'yesterday' for someone else.",
-    learned: "Good products hide complexity. Great ones hide it without lying.",
+      "Engineered a full pipeline using Python, Spotify Web API, Kafka, Spark Structured Streaming, Iceberg, and PostgreSQL — then put a Gemini-powered LangGraph agent on top with MusicBrainz metadata enrichment.",
+    broke: "Keeping batch snapshots and near-real-time playback events consistent without duplicate rows or schema drift.",
+    learned: "Great agentic AI is 80% clean data engineering underneath — Iceberg + incremental validation made the 14 tools reliable.",
   },
   {
-    name: "Watchlist Wizard",
-    emoji: "🧙",
-    tagline: "Pick what to watch based on mood, time left, and who's on the couch.",
-    tags: ["TypeScript", "Postgres", "Recommendation"],
+    name: "Indian Food Knowledge Assistant",
+    emoji: "🍛",
+    tagline: "Specialized Indian food & nutrition RAG chatbot powered by Gemma 2-9b, ChromaDB, and voice-to-text.",
+    tags: ["LangChain", "Gemma 2-9b", "ChromaDB", "RAG"],
     story:
-      "Friend groups lose 40 minutes choosing a movie. This cuts it to 40 seconds with a fair-vote algorithm.",
-    broke: "My first scoring formula recommended the same sad film to everyone. Feelings aren't linear.",
-    learned: "Ship the ugly version, let real friends break it, then iterate.",
+      "Scraped and curated Indian food datasets, fine-tuned Gemma 2-9b, and added all-MiniLM-L6-v2 embeddings, voice-to-text, calorie tracking, and persistent dietary profiles.",
+    broke: "Generic LLM responses hallucinated regional Indian ingredients and portion calories before domain curation.",
+    learned: "Domain-specific chunking, embeddings, and persistent user memory turn a generic chatbot into an actual assistant.",
   },
   {
-    name: "Pixel Quest Tracker",
-    emoji: "🕹️",
-    tagline: "Track backlog, achievements and 'just one more run' hours.",
-    tags: ["Node", "Charts", "Steam API"],
-    story: "A dashboard for my own gaming backlog that accidentally became a motivational tool.",
-    broke: "Rate limits. I DDoS'd myself on launch day.",
-    learned: "Cache like you mean it, and read the API docs first.",
+    name: "Exascale AI — HSL ERP & CredAIS (Internship)",
+    emoji: "⚙️",
+    tagline: "AI item auto-categorization (NLP/ML/LLMs) and Power BI analytics for industrial ERP & survey platforms.",
+    tags: ["NLP", "LLMs", "Power BI", "ETL"],
+    story:
+      "Cleaned and validated industrial datasets for HSL ERP, deployed an AI auto-categorization system (Category, Subcategory, Item Type), and built CredAIS Power BI dashboards.",
+    broke: "Messy, inconsistent user-entered item descriptions that tripped up naive keyword rules.",
+    learned: "Benchmarking classic ML against LLMs in production shows exactly where speed, cost, and accuracy meet.",
+  },
+  {
+    name: "C-DAC Climate Forecasting & IEEE Security Paper",
+    emoji: "🌦️",
+    tagline: "Stacked LSTM on 41 years of climate data (R² = 0.9655) + IEEE paper on securing LLM-generated code.",
+    tags: ["TensorFlow", "LSTM", "xarray", "IEEE", "LLM Security"],
+    story:
+      "At C-DAC, trained a stacked LSTM on NCMRWF IMDAA reanalysis data for 3-hour-ahead temperature prediction (MAE = 1.06 K). Separately published an IEEE paper on hybrid static analysis + LLM review for code security.",
+    broke: "Temporal leakage and scaling across 41 years of gridded NetCDF climate arrays.",
+    learned: "Sequence models shine when preprocessing is airtight — and LLMs need deterministic static analysis guardrails.",
   },
 ];
 
@@ -157,23 +166,30 @@ export interface WatchItem {
 export const MOODS = ["Cozy", "Mind-bending", "Hype", "Cry", "Laugh", "Think"];
 
 export const WATCH: WatchItem[] = [
-  { id: "m1", title: "Spirited Away", kind: "Movie", year: 2001, rating: 10, moods: ["Cozy", "Cry", "Think"], take: "The first film that made me feel homesick for a place that doesn't exist.", hue: 190 },
-  { id: "m2", title: "Interstellar", kind: "Movie", year: 2014, rating: 9.5, moods: ["Mind-bending", "Cry", "Think"], take: "Watch it loud. The organ scene is a religious experience.", hue: 25 },
-  { id: "m3", title: "Everything Everywhere…", kind: "Movie", year: 2022, rating: 9.5, moods: ["Mind-bending", "Laugh", "Cry"], take: "Chaos with a huge heart. Hot dog fingers and all.", hue: 300 },
-  { id: "m4", title: "Mad Max: Fury Road", kind: "Movie", year: 2015, rating: 9, moods: ["Hype"], take: "A two-hour chase scene that somehow has character arcs.", hue: 12 },
-  { id: "m5", title: "The Grand Budapest Hotel", kind: "Movie", year: 2014, rating: 8.5, moods: ["Cozy", "Laugh"], take: "Every frame is a postcard. Comfort-food cinema.", hue: 340 },
-  { id: "a1", title: "Frieren", kind: "Anime", year: 2023, rating: 10, moods: ["Cozy", "Cry", "Think"], take: "About what we do with time after the adventure ends. Quietly devastating.", hue: 160 },
-  { id: "a2", title: "Steins;Gate", kind: "Anime", year: 2011, rating: 9.5, moods: ["Mind-bending", "Cry", "Hype"], take: "Slow first half, then it grabs your heart and never lets go.", hue: 45 },
-  { id: "a3", title: "Hunter × Hunter", kind: "Anime", year: 2011, rating: 9.5, moods: ["Hype", "Think"], take: "The best-written shonen ever. Chimera Ant arc changed me.", hue: 130 },
-  { id: "a4", title: "Gintama", kind: "Anime", year: 2006, rating: 9, moods: ["Laugh", "Cry"], take: "Will make you laugh until you can't breathe, then wreck you in one episode.", hue: 215 },
-  { id: "a5", title: "Mushishi", kind: "Anime", year: 2005, rating: 9, moods: ["Cozy", "Think"], take: "A rainy-day anime. Zero stakes, infinite atmosphere.", hue: 100 },
-  { id: "s1", title: "Severance", kind: "Series", year: 2022, rating: 9.5, moods: ["Mind-bending", "Think"], take: "Corporate dystopia with the most unsettling hallway ever filmed.", hue: 175 },
-  { id: "s2", title: "Brooklyn Nine-Nine", kind: "Series", year: 2013, rating: 9, moods: ["Laugh", "Cozy"], take: "My comfort rewatch. Cool cool cool.", hue: 235 },
-  { id: "s3", title: "Arcane", kind: "Series", year: 2021, rating: 10, moods: ["Hype", "Cry", "Think"], take: "Proof that animation and game adaptations can be pure art.", hue: 280 },
-  { id: "s4", title: "Chernobyl", kind: "Series", year: 2019, rating: 9, moods: ["Think", "Cry"], take: "Five episodes you'll never forget and never want to rewatch.", hue: 70 },
+  // Anime
+  { id: "a1", title: "Naruto", kind: "Anime", year: 2002, rating: 9.5, moods: ["Hype", "Cry"], take: "The blueprint. Grew up on it and the emotional peaks still hit.", hue: 30 },
+  { id: "a2", title: "Attack on Titan", kind: "Anime", year: 2013, rating: 10, moods: ["Hype", "Mind-bending", "Think"], take: "Peak storytelling, insane twists, and zero wasted foreshadowing.", hue: 10 },
+  { id: "a3", title: "Jujutsu Kaisen", kind: "Anime", year: 2020, rating: 9.5, moods: ["Hype"], take: "Top-tier choreography and pure adrenaline every time a domain expands.", hue: 265 },
+  { id: "a4", title: "Haikyuu!!", kind: "Anime", year: 2014, rating: 9.5, moods: ["Hype", "Cozy"], take: "Makes a volleyball rally feel like a life-or-death boss fight.", hue: 25 },
+  { id: "a5", title: "Cyberpunk: Edgerunners", kind: "Anime", year: 2022, rating: 9.5, moods: ["Hype", "Cry"], take: "Neon chaos that breaks your heart in ten episodes flat.", hue: 320 },
+  { id: "a6", title: "Frieren", kind: "Anime", year: 2023, rating: 10, moods: ["Cozy", "Cry", "Think"], take: "About what we do with time after the adventure ends. Quietly devastating.", hue: 160 },
+  // Movies
+  { id: "m1", title: "The Truman Show", kind: "Movie", year: 1998, rating: 9.5, moods: ["Think", "Cry"], take: "Starts funny, ends haunting. One of the smartest scripts ever.", hue: 195 },
+  { id: "m2", title: "Spider-Man: Into the Spider-Verse", kind: "Movie", year: 2018, rating: 10, moods: ["Hype", "Cozy"], take: "Every frame is art and the leap-of-faith scene is untouchable.", hue: 350 },
+  { id: "m3", title: "Scary Movie", kind: "Movie", year: 2000, rating: 8.5, moods: ["Laugh"], take: "Zero-filter parody comedy that never gets old with friends.", hue: 45 },
+  { id: "m4", title: "Interstellar", kind: "Movie", year: 2014, rating: 10, moods: ["Mind-bending", "Cry", "Think"], take: "Watch it loud. Hans Zimmer + relativity is unmatched.", hue: 215 },
+  { id: "m5", title: "Inception", kind: "Movie", year: 2010, rating: 9.5, moods: ["Mind-bending", "Hype", "Think"], take: "Heist movie inside dreams — still finding details on rewatches.", hue: 205 },
+  { id: "m6", title: "Dune: Part Two", kind: "Movie", year: 2024, rating: 9.5, moods: ["Hype", "Think"], take: "Pure theatrical scale. You feel every thumper in your chest.", hue: 35 },
+  // Series
+  { id: "s1", title: "Arcane", kind: "Series", year: 2021, rating: 10, moods: ["Hype", "Cry", "Think"], take: "Proof that animation can outclass almost everything in live action.", hue: 280 },
+  { id: "s2", title: "Game of Thrones", kind: "Series", year: 2011, rating: 9.5, moods: ["Hype", "Think"], take: "Unrivaled world-building and political tension at its peak.", hue: 15 },
+  { id: "s3", title: "Dark", kind: "Series", year: 2017, rating: 10, moods: ["Mind-bending", "Think"], take: "The most tightly plotted time-travel puzzle ever put on screen.", hue: 175 },
+  { id: "s4", title: "The Expanse", kind: "Series", year: 2015, rating: 9, moods: ["Think", "Hype"], take: "Hard sci-fi that respects physics and politics equally.", hue: 225 },
+  { id: "s5", title: "Stranger Things", kind: "Series", year: 2016, rating: 9, moods: ["Hype", "Cozy"], take: "80s synth nostalgia mixed with real stakes.", hue: 355 },
+  { id: "s6", title: "The Office", kind: "Series", year: 2005, rating: 9.5, moods: ["Laugh", "Cozy"], take: "Ultimate comfort rewatch. Always on in the background.", hue: 200 },
 ];
 
-export const NOW_WATCHING = { title: "Dungeon Meshi", kind: "Anime", progress: 14, total: 24 };
+export const NOW_WATCHING = { title: "Frieren: Beyond Journey's End", kind: "Anime", progress: 20, total: 28 };
 
 /* ── Player ──────────────────────────────────────────────── */
 export type Tier = "S" | "A" | "B" | "C";
@@ -186,25 +202,21 @@ export interface Game {
 }
 
 export const GAMES: Game[] = [
-  { id: "g1", title: "Hollow Knight", genre: "Metroidvania", hours: 92, tier: "S" },
-  { id: "g2", title: "Elden Ring", genre: "Action RPG", hours: 180, tier: "S" },
-  { id: "g3", title: "Hades", genre: "Roguelike", hours: 120, tier: "S" },
-  { id: "g4", title: "Disco Elysium", genre: "Narrative RPG", hours: 48, tier: "A" },
-  { id: "g5", title: "Stardew Valley", genre: "Farming sim", hours: 210, tier: "A" },
-  { id: "g6", title: "Celeste", genre: "Platformer", hours: 22, tier: "A" },
-  { id: "g7", title: "Valorant", genre: "Tactical FPS", hours: 400, tier: "B" },
-  { id: "g8", title: "Cyberpunk 2077", genre: "Open world", hours: 85, tier: "B" },
-  { id: "g9", title: "Minecraft", genre: "Sandbox", hours: 300, tier: "B" },
-  { id: "g10", title: "Mobile gacha (RIP wallet)", genre: "Regret", hours: 150, tier: "C" },
+  { id: "g1", title: "Red Dead Redemption 2", genre: "Open-world Narrative", hours: 180, tier: "S" },
+  { id: "g2", title: "God of War (2018)", genre: "Action Adventure", hours: 75, tier: "S" },
+  { id: "g3", title: "God of War Ragnarök", genre: "Action Adventure", hours: 85, tier: "S" },
+  { id: "g4", title: "Clair Obscur: Expedition 33", genre: "Turn-based RPG", hours: 55, tier: "S" },
+  { id: "g5", title: "Minecraft", genre: "Sandbox", hours: 320, tier: "A" },
+  { id: "g6", title: "Fortnite", genre: "Battle Royale", hours: 240, tier: "A" },
 ];
 
-export const NOW_PLAYING = { title: "Hollow Knight: Silksong", note: "Dying a lot. Loving it.", progress: 38 };
+export const NOW_PLAYING = { title: "Clair Obscur: Expedition 33", note: "Parrying everything and soaking in the soundtrack.", progress: 65 };
 
 export const PLAYER_TYPES = [
-  { label: "Storyteller", value: 90, emoji: "📖" },
-  { label: "Explorer", value: 74, emoji: "🗺️" },
-  { label: "Completionist", value: 58, emoji: "🏆" },
-  { label: "Competitor", value: 42, emoji: "⚔️" },
+  { label: "Storyteller", value: 92, emoji: "📖" },
+  { label: "Explorer", value: 84, emoji: "🗺️" },
+  { label: "Competitor", value: 76, emoji: "⚔️" },
+  { label: "Completionist", value: 68, emoji: "🏆" },
 ];
 
 /* ── Wanderer ────────────────────────────────────────────── */
@@ -223,12 +235,11 @@ export interface Trip {
 }
 
 export const TRIPS: Trip[] = [
-  { id: "t1", city: "Ladakh", country: "India", lat: 34.15, lon: 77.58, year: 2019, emoji: "🏔️", highlight: "A bike ride over the highest pass I'll probably ever cross.", tip: "Acclimatise for two days. Seriously. Don't be a hero.", food: "Butter tea & thukpa", again: 5 },
-  { id: "t2", city: "Bali", country: "Indonesia", lat: -8.4, lon: 115.19, year: 2020, emoji: "🌴", highlight: "Sunrise over a volcano, then breakfast in the clouds.", tip: "Rent a scooter, get lost on purpose.", food: "Nasi campur at a roadside warung", again: 4 },
-  { id: "t3", city: "Kyoto", country: "Japan", lat: 35.01, lon: 135.77, year: 2022, emoji: "⛩️", highlight: "Empty bamboo grove at 6am — the quiet was unreal.", tip: "Walk everywhere. The best temples aren't on the map.", food: "Konbini egg sandwich (yes, really)", again: 5 },
-  { id: "t4", city: "Istanbul", country: "Türkiye", lat: 41.01, lon: 28.98, year: 2023, emoji: "🕌", highlight: "Ferry rides across two continents for the price of a coffee.", tip: "Take the ferry at sunset, bring a simit.", food: "Fresh simit + çay", again: 5 },
-  { id: "t5", city: "Lisbon", country: "Portugal", lat: 38.72, lon: -9.14, year: 2023, emoji: "🚋", highlight: "Tram 28, wrong stop, found the best pastry of my life.", tip: "Wear comfy shoes. Every street is a hill.", food: "Pastel de nata, warm, at 8am", again: 4 },
-  { id: "t6", city: "Reykjavík", country: "Iceland", lat: 64.15, lon: -21.94, year: 2024, emoji: "🌌", highlight: "Northern lights on the last night — after giving up on them.", tip: "Chase clear skies, not forecasts.", food: "Hot dog at Bæjarins Beztu", again: 4 },
+  { id: "t1", city: "Goa", country: "India", lat: 15.30, lon: 74.12, year: 2024, emoji: "🏖️", highlight: "Late-night coastal drives, good food, and zero schedule with friends.", tip: "Rent a car/bike and explore South Goa beaches early morning.", food: "Seafood & beach-shack grills", again: 5 },
+  { id: "t2", city: "Pondicherry", country: "India", lat: 11.94, lon: 79.81, year: 2024, emoji: "🌊", highlight: "Quick getaway from VIT — French Quarter walks and sunrise by Rock Beach.", tip: "Cycle around White Town before noon.", food: "Wood-fired pizza & cold coffee", again: 5 },
+  { id: "t3", city: "Manali", country: "India", lat: 32.24, lon: 77.19, year: 2023, emoji: "🏔️", highlight: "Mountain treks, crisp cold air, and adrenaline-rush activities in the valley.", tip: "Start treks early and layer up — mountain weather flips fast.", food: "Hot maggi & momos at a ridge", again: 5 },
+  { id: "t4", city: "Shimla", country: "India", lat: 31.10, lon: 77.17, year: 2023, emoji: "🌲", highlight: "Winding mountain roads, pine trails, and views over the ridge.", tip: "Skip the crowded main strip and hike the quieter forest trails.", food: "Steaming chai & local siddu", again: 4 },
+  { id: "t5", city: "Raipur", country: "India", lat: 21.25, lon: 81.63, year: 2025, emoji: "🏠", highlight: "Home base — gym sessions, car drives, and late-night food runs with the crew.", tip: "Never underestimate a good home-city food spot.", food: "Good local street food & home chai", again: 5 },
 ];
 
 /* ── Thinker ─────────────────────────────────────────────── */
@@ -236,61 +247,54 @@ export const ADVICE_CATS = ["Life", "Career", "Code", "People", "Money"] as cons
 export type AdviceCat = (typeof ADVICE_CATS)[number];
 
 export const ADVICE: { cat: AdviceCat; text: string }[] = [
-  { cat: "Life", text: "You don't need to feel ready. You need to start while a little scared." },
-  { cat: "Life", text: "Take the long way home sometimes. Most good ideas live there." },
-  { cat: "Life", text: "Rest is not a reward for finishing. It's part of the work." },
-  { cat: "Life", text: "Be the person who says 'let's go' first." },
-  { cat: "Career", text: "Your first job title is a lot less important than who you learn from." },
-  { cat: "Career", text: "Say 'I don't know yet' in meetings. It's a superpower." },
-  { cat: "Career", text: "Build in public. Even small. Especially small." },
-  { cat: "Code", text: "Make it work, make it right, make it fast — in that order." },
-  { cat: "Code", text: "Delete code with joy. The best line is the one you didn't write." },
-  { cat: "Code", text: "Read other people's code like you'd read their diary: with curiosity, not judgement." },
-  { cat: "Code", text: "If you can't explain the bug to a rubber duck, you don't understand it yet." },
-  { cat: "People", text: "Reply to the message you've been avoiding. It's never as heavy as you think." },
-  { cat: "People", text: "Be kind to the version of you from last year. They did their best." },
-  { cat: "People", text: "Compliment people out loud. Everyone's thinking it, no one's saying it." },
-  { cat: "Money", text: "Spend on experiences and tools. Be boring about everything else." },
-  { cat: "Money", text: "Pay yourself first, even if it's tiny. The habit matters more than the number." },
+  { cat: "Life", text: "Hit the gym even on days you don't feel like it — momentum beats motivation." },
+  { cat: "Life", text: "Chase experiences that give you an adrenaline rush; stories age better than things." },
+  { cat: "Life", text: "Good food, good friends, and a solid road trip fix 90% of bad weeks." },
+  { cat: "Career", text: "Build end-to-end systems, not just notebook demos — shipping teaches what tutorials skip." },
+  { cat: "Career", text: "Benchmark your models honestly. An R² number means nothing without a real baseline." },
+  { cat: "Code", text: "Clean data beats a clever model every single time." },
+  { cat: "Code", text: "Never trust LLM output without deterministic validation or static analysis." },
+  { cat: "People", text: "Show up for your friends when it's inconvenient. That's the whole secret." },
+  { cat: "Money", text: "Read The Almanack of Naval Ravikant: build leverage with code and media, not just hours." },
+  { cat: "Money", text: "Spend on health, travel, and skills; stay ruthless about everything else." },
 ];
 
 export const HOT_TAKES = [
-  { id: "h1", text: "Subs > dubs. Except for Cowboy Bebop, fight me.", agree: 64, disagree: 36 },
-  { id: "h2", text: "Tabs are better than spaces, and I'm not sorry.", agree: 41, disagree: 59 },
-  { id: "h3", text: "The book is NOT always better than the movie.", agree: 72, disagree: 28 },
-  { id: "h4", text: "Pineapple on pizza is genuinely good.", agree: 58, disagree: 42 },
-  { id: "h5", text: "Every dev should try making a game at least once.", agree: 83, disagree: 17 },
+  { id: "h1", text: "Dark is the best-written sci-fi series ever made.", agree: 78, disagree: 22 },
+  { id: "h2", text: "Data engineering is 80% of real-world AI.", agree: 86, disagree: 14 },
+  { id: "h3", text: "God of War (2018) + Ragnarök is peak modern gaming.", agree: 84, disagree: 16 },
+  { id: "h4", text: "Mountains > beaches, especially when trekking is involved.", agree: 71, disagree: 29 },
+  { id: "h5", text: "Fred again.. + late-night driving is undefeated.", agree: 81, disagree: 19 },
 ];
 
 export const RULES = [
-  "Leave every place a bit better than I found it.",
-  "Learn one thing a week, even if it's useless.",
-  "Finish the thing. Done beats perfect.",
-  "Phone down at dinner. Always.",
-  "Say thank you like you mean it.",
+  "Never skip a workout twice in a row.",
+  "Ship the pipeline, then optimize the model.",
+  "Say yes to mountain treks and spontaneous drives.",
+  "Read deeply — Naval Ravikant for clarity, ASOIAF for scale.",
+  "Keep the circle tight, loyal, and hungry to grow.",
 ];
 
 /* ── Connect ─────────────────────────────────────────────── */
 export const VIBES = [
-  { id: "v1", left: "Early bird 🌅", right: "Night owl 🦉", me: 78 },
-  { id: "v2", left: "Planner 📅", right: "Spontaneous 🎲", me: 62 },
-  { id: "v3", left: "Beach 🏖️", right: "Mountains 🏔️", me: 85 },
-  { id: "v4", left: "Quiet night in 🛋️", right: "Big night out 🎉", me: 30 },
-  { id: "v5", left: "Cats 🐱", right: "Dogs 🐶", me: 40 },
-  { id: "v6", left: "Spicy 🌶️", right: "Mild 🥛", me: 18 },
+  { id: "v1", left: "Early bird 🌅", right: "Night owl 🦉", me: 76 },
+  { id: "v2", left: "Beach 🏖️", right: "Mountains 🏔️", me: 84 },
+  { id: "v3", left: "Chill drive 🚗", right: "Adrenaline rush ⚡", me: 82 },
+  { id: "v4", left: "Notebooks 📓", right: "Prod pipelines ⚙️", me: 88 },
+  { id: "v5", left: "Quiet night in 🛋️", right: "Out with friends 🎉", me: 68 },
+  { id: "v6", left: "Chai ☕", right: "Pre-workout ⚡", me: 55 },
 ];
 
 export const AMA = [
-  { q: "What's your comfort show?", a: "Brooklyn Nine-Nine when I'm tired, Mushishi when I'm sad, Frieren when I want to feel everything." },
-  { q: "Most underrated game?", a: "Hades. Everyone knows it's good, but few realise it's one of the best-written games of the decade." },
-  { q: "Best trip, and why?", a: "Ladakh. Not because of the views — because nobody had a phone signal and we actually talked." },
-  { q: "What do you do when you're stuck on a bug?", a: "Walk. Water. Explain it out loud. In that order. 80% of the time, the walk solves it." },
-  { q: "Advice for someone starting out?", a: "Make small, weird, finished things. A finished ugly project teaches more than ten perfect plans." },
-  { q: "What's your hidden talent?", a: "I can recommend you the perfect anime within three questions. Try me." },
-  { q: "Coffee or chai?", a: "Chai in the morning, coffee when I'm in 'ship it' mode. Both is the real answer." },
+  { q: "What are you building right now?", a: "Data Science Intern at Exascale AI — working on NLP/LLM item auto-categorization and analytics, plus streaming Lakehouse + LangGraph agents." },
+  { q: "Favorite book?", a: "The Almanack of Naval Ravikant for mindset and leverage, and Game of Thrones for sheer world-building." },
+  { q: "Go-to music while coding or at the gym?", a: "The Weeknd, Fred again.., KR$NA, Chaar Diwari, Lana Del Rey, and Kanye West." },
+  { q: "Best trip so far?", a: "Manali & Shimla for mountain trekking and adrenaline, and Goa & Pondicherry for coastal drives with friends." },
+  { q: "Favorite games of all time?", a: "Red Dead Redemption 2, God of War (2018 & Ragnarök), Expedition 33, Minecraft, and Fortnite." },
+  { q: "What's your ideal weekend?", a: "Morning gym, good food, a long drive, and either a mountain trail or gaming with friends." },
 ];
 
 export const GUESTBOOK_SEED = [
-  { name: "Sam", msg: "Your Frieren take made me start the show. Thanks (and sorry for the tears).", at: "2 days ago" },
-  { name: "Priya", msg: "Lisbon pastry tip confirmed. Life-changing.", at: "last week" },
+  { name: "Exascale Team", msg: "HSL ERP auto-categorization is live and clean!", at: "recently" },
+  { name: "VIT Crew", msg: "Pondicherry trip + late-night RDR2 sessions undefeated.", at: "last month" },
 ];

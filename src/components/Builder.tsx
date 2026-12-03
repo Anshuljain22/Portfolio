@@ -4,7 +4,7 @@ import { LENSES, useLens, type LensId } from "../lens";
 import { Card, Chip, Section } from "./ui";
 import { cn } from "../utils/cn";
 
-const CATS: ("All" | StackCat)[] = ["All", "Frontend", "Backend", "Tools", "Learning"];
+const CATS: ("All" | StackCat)[] = ["All", "AI / ML", "Data Eng", "Backend", "Tools"];
 const LEVEL = ["", "Learning", "Comfortable", "Love it"];
 
 function StackExplorer() {
